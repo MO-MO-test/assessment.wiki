@@ -8,3 +8,6 @@
 
 [こちらのリンクから遊べます。](https://mo-mo-test.github.io/assessment/assessment.html)
 
+## 診断結果
+
+[こちら](Results)
